@@ -168,7 +168,7 @@ Um teste bem-sucedido não conta como alarme. A quantidade de alarmes usada no c
 | Próxima intervenção | Fila de prioridade | Ordenar pela urgência da ação e pelo escore; heap com inserção/retirada O(log n) |
 | Acompanhar histórico | Lista de eventos por ativo, ordenada por data | Recuperar eventos do período e preservar o encadeamento cronológico |
 
-Para a fila de prioridade, `heapq` usa um heap mínimo; a chave será formada por valores negativos para que maior urgência e maior escore sejam recuperados primeiro. Quando o diagnóstico mudar, a entrada anterior deverá ser substituída ou invalidada para impedir recomendações desatualizadas. Referências técnicas: [11–14].
+Para a fila de prioridade, `heapq` usa um heap mínimo; a chave será formada por valores negativos para que maior urgência e maior escore sejam recuperados primeiro. Quando o diagnóstico mudar, a entrada anterior deverá ser substituída ou invalidada para impedir recomendações desatualizadas. Referências técnicas: [11–13].
 
 ### 4.3 Algoritmo de classificação — Opção B
 
@@ -266,7 +266,7 @@ Os pesos, os limites e as faixas foram propostos para o protótipo e não deriva
 
 Exemplo SAT: `100 × (0,35 × 0,97 + 0,25 × 0,85 + 0,20 × 0,20 + 0,20 × 0,888888…) = 76,9777…`.
 
-O cálculo e a classificação usam o valor sem arredondamento; o painel pode exibir duas casas decimais ou um inteiro como síntese, sem modificar as faixas. O DAI também é crítico por possuir alarme ativo e estar 45 minutos sem imagens, mesmo independentemente do índice. O SAT permanece online, mas apresenta perda de qualidade e atraso na manutenção preventiva.
+O cálculo e a classificação usam o valor sem arredondamento; o painel pode exibir duas casas decimais ou um inteiro como síntese, sem modificar as faixas. O DAI também é crítico por possuir alarme ativo e estar 45 minutos sem imagens, independentemente do índice. O SAT permanece online, mas apresenta perda de qualidade e atraso na manutenção preventiva.
 
 ### 4.5 Resumo dos dados e indicadores do CMA
 
@@ -447,7 +447,7 @@ A principal contribuição desta Sprint é definir uma base explicável para o p
 6. Pacific Northwest National Laboratory (programa FEMP, U.S. Department of Energy). [O&M Best Practices — Maintenance Approaches](https://www.pnnl.gov/projects/om-best-practices/maintenance-approaches). Definição de manutenção corretiva (reativa), preventiva e preditiva.
 7. NIST. [Five Simple Digital Applications That Are Changing Manufacturing](https://www.nist.gov/blogs/manufacturing-innovation-blog/five-simple-digital-applications-are-changing-manufacturing). Seção sobre manutenção preditiva.
 8. IBM. [What's new in IBM Maximo Health 8.7, IBM Maximo Predict 8.7, and IBM Maximo Health and Predict - Utilities 8.5](https://www.ibm.com/docs/SS7PRM_cd/com.ibm.ah.doc/overview/whats_new_87.html). Documentação do produto.
-9. SAP Learning. [Configuring Rules — SAP Asset Performance Management](https://learning.sap.com/courses/managing-sap-asset-performance-management/configuring-rules). Regras, indicadores e alertas de monitoramento da condição.
+9. SAP Help Portal. [Monitoramento do estado de ativos — SAP Asset Performance Management](https://help.sap.com/docs/SAP_APM/8c95dca44fda4d56a17f6494f421758d/100020990539425195769226c12e0333.html?locale=pt-BR). Regras, indicadores e alertas de monitoramento da condição.
 10. Siemens. [Senseye Predictive Maintenance](https://www.siemens.com/pt-br/products/industrial-digitalization-services/senseye-predictive-maintenance/); [documentação de terminologia e Attention Index](https://developer.siemens.com/senseye/introduction/terminology.html).
 11. Python Software Foundation. [Sorting Techniques](https://docs.python.org/3/howto/sorting.html).
 12. Python Software Foundation. [bisect — Array bisection algorithm](https://docs.python.org/3/library/bisect.html).
